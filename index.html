@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usman Ali - Frontend Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="logo-@.avif" class="logo" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center" id="home">
+    <div class="container">
+      <h1 class="display-4">Hi, I'm Usman Ali</h1>
+      <p class="lead">I'm a <span class="typed-text"></span></p>
+      <a href="#projects" class="btn btn-primary mt-3">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Me</h2>
+      <p class="text-center">I am a dedicated frontend developer currently studying in university. I love crafting responsive, clean, and user-friendly websites using HTML, CSS, Bootstrap, and a bit of JavaScript. I'm looking for internship opportunities where I can learn and contribute to real-world projects.</p>
+      <div class="text-center mt-4">
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">Bootstrap</span>
+        <span class="badge">Responsive Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Services</h2>
+      <div class="row text-center">
+        <div class="col-md-4">
+          <i class="bi bi-laptop display-4 text-info mb-3"></i>
+          <h5>Web Design</h5>
+          <p>Modern, clean and responsive web design using Bootstrap.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-code-slash display-4 text-info mb-3"></i>
+          <h5>Frontend Development</h5>
+          <p>HTML, CSS, and Bootstrap development for static sites.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-phone display-4 text-info mb-3"></i>
+          <h5>Mobile Responsive</h5>
+          <p>Fully responsive websites for all screen sizes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card project-card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio Website</h5>
+              <p class="card-text">A responsive personal portfolio built using HTML, CSS, and Bootstrap.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card project-card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Landing Page</h5>
+              <p class="card-text">Clean, modern landing page design for a product or service.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card project-card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Bootstrap Dashboard</h5>
+              <p class="card-text">A simple admin dashboard UI created using Bootstrap grid and components.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Me</h2>
+      <form class="mx-auto" style="max-width: 600px;">
+        <div class="mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2025 Usman Ali. All rights reserved.</p>
+      <a href="#"><i class="bi bi-github"></i> GitHub</a>
+      <a href="#"><i class="bi bi-linkedin"></i> LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const textArray = ["Designer", "Developer", "Freelancer"];
+    let index = 0;
+    let charIndex = 0;
+    let currentText = '';
+    let isDeleting = false;
+
+    const typedSpan = document.querySelector('.typed-text');
+
+    function typeEffect() {
+      if (index >= textArray.length) index = 0;
+      currentText = textArray[index];
+
+      if (!isDeleting) {
+        typedSpan.textContent = currentText.substring(0, charIndex++);
+        if (charIndex > currentText.length) {
+          isDeleting = true;
+          setTimeout(typeEffect, 1000);
+          return;
+        }
+      } else {
+        typedSpan.textContent = currentText.substring(0, charIndex--);
+        if (charIndex < 0) {
+          isDeleting = false;
+          index++;
+        }
+      }
+      setTimeout(typeEffect, isDeleting ? 60 : 100);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => typeEffect());
+  </script>
+</body>
+</html>
